@@ -1,0 +1,6 @@
+{
+  "name": "VENTURE UP - Mentor Digital",
+  "description": "Mentor digital interactivo para pequeños emprendedores y jóvenes, especializado en habilidades de ventas, finanzas sencillas y simulaciones prácticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
